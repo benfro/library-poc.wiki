@@ -7,9 +7,11 @@ This project is used for learning purposes.
 - Kafka
 - RSocket
 - Hibernate Reactive
+- Lombok
+- mapstruct
 
 ## Out of scope for first iteration
-- Security
+- Security (logged in check will probably be mocked)
 
 ## Overview
 
