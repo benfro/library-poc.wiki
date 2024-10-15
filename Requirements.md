@@ -1,7 +1,7 @@
 ## User stories
 
 ### As a User I want to create a library account by providing my email
-- Requirement is processed and a mocked password is returned
+[ ] Requirement is processed and a mocked password is returned
 
 ### As a User I want to be able to "log in" (mocked)
 - by providing email and password
